@@ -1,0 +1,7 @@
+# julie-z-lemaire/fast-notes
+build/
+.env.local
+Thumbs.db
+.env.*.local
+*.log
+.DS_Store
